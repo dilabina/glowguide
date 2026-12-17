@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  body {
+    background-color: #FFFDFB;
+    color: #75545D;
+  }
+}
+
+/* Custom scrollbar in palette colors */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5EBDD;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D99AAF;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #75545D;
+}
+
+/* Glassmorphism and soft badges */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(248, 220, 232, 0.6);
+}
+
+.glow-gradient-header {
+  background: linear-gradient(135deg, #FFFDFB 0%, #F8DCE8 50%, #F5EBDD 100%);
+}
+
+.glow-card-hover {
+  transition: all 0.25s ease-in-out;
+}
+.glow-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px -6px rgba(217, 154, 175, 0.25);
+}
+
